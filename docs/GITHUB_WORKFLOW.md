@@ -65,12 +65,3 @@ ewairi
 
 Additional team members will be added as required.
 
-## 7. Release Management
-
-The final approved project release will use the tag:
-
-v1.0
-
-## 8. Team Responsibilities
-
-All members should contribute through meaningful commits, code reviews, testing and documentation.

@@ -30,18 +30,9 @@ The project requires contributions in the following areas:
 
 | Team Member | Assigned Tasks | Completed Contributions |
 |---|---|---|
-| A | Project coordination |  |
-|B  | RMI implementation |  |
-| C | Client development |  |
-| D | Testing |  |
-| E | Documentation | |
+| A | Project coordination |Jackline Chesang  |
+|B  | RMI implementation | Apollo Mwangi |
+| C | Client development | hydra zuma |
+| D | Testing | all |
+| E | Documentation |Jackline |
 
-## Team Commitment
-
-All members are expected to contribute meaningfully to the project.
-
-Actual contributions will be updated throughout development to ensure accurate representation of each member's work.
-
-## Declaration
-
-The team confirms that individual contributions should be recorded honestly and reflect the work actually completed by each member.
